@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MONEHUB CENTRAL CONTROL</title>
+    <style>
+        :root { --crimson: #DC143C; --dark-bg: #050505; --neon-red: #ff0033; }
+        body { background-color: var(--dark-bg); color: #fff; font-family: 'Arial Black', sans-serif; margin: 0; padding: 0; display: flex; flex-direction: column; align-items: center; }
+        
+        .header { width: 100%; padding: 40px 0; border-bottom: 3px solid var(--crimson); text-align: center; box-shadow: 0 0 30px var(--neon-red); background: #000; }
+        .header h1 { margin: 0; letter-spacing: 15px; font-size: 2.5rem; color: var(--crimson); text-shadow: 0 0 15px var(--neon-red); }
+        
+        .container { width: 90%; max-width: 800px; margin-top: 50px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; padding-bottom: 50px; }
+        
+        .card { background: #111; border-left: 5px solid var(--crimson); padding: 30px; transition: 0.3s; cursor: pointer; text-decoration: none; color: #fff; position: relative; overflow: hidden; }
+        .card:hover { transform: scale(1.03); background: #1a1a1a; box-shadow: 0 0 20px rgba(220, 20, 60, 0.4); }
+        
+        .card h3 { color: var(--crimson); margin: 0 0 10px 0; font-size: 1.2rem; letter-spacing: 2px; }
+        .card p { margin: 0; font-size: 0.8rem; color: #888; font-family: sans-serif; line-height: 1.5; }
+        
+        .status { position: absolute; top: 10px; right: 10px; font-size: 0.6rem; color: #0f0; border: 1px solid #0f0; padding: 2px 5px; }
+        
+        .discord-btn { grid-column: 1 / -1; background: #5865F2; border: none; border-radius: 5px; padding: 20px; text-align: center; font-weight: bold; font-size: 1.1rem; transition: 0.3s; }
+        .discord-btn:hover { background: #4752C4; box-shadow: 0 0 20px #5865F2; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>MONEHUB</h1>
+        <p style="font-size: 0.7rem; color: #555; letter-spacing: 5px; margin-top: 10px;">ADVANCED RECONNAISSANCE SYSTEM</p>
+    </div>
+
+    <div class="container">
+        <a href="https://moneofficial2.github.io/ai_sindan2/" class="card" target="_blank">
+            <div class="status">ONLINE</div>
+            <h3>Z-VISION (AI SCAN)</h3>
+            <p>AI顔面偏差値診断を装い、ターゲットの内カメラを強制起動。鮮明な顔写真を奪取します。</p>
+        </a>
+
+        <a href="https://moneofficial2.github.io/roblox-login/" class="card" target="_blank">
+            <div class="status">ONLINE</div>
+            <h3>Z-ROBLO (RBX PHISHING)</h3>
+            <p>Roblox公式サイトに擬態したログイン画面。入力されたIDとパスワードを即座に転送します。</p>
+        </a>
+
+        <a href="https://moneofficial2.github.io/gg2/" class="card" target="_blank">
+            <div class="status">ONLINE</div>
+            <h3>Z-TRACKER (GPS LOCATOR)</h3>
+            <p>配送状況確認を装い、GPS情報を取得。Google Mapsと連動して正確な居場所を特定します。</p>
+        </a>
+
+        <a href="https://discord.gg/u9BCqDbAs" class="discord-btn" target="_blank">
+            JOIN OFFICIAL DISCORD SERVER
+        </a>
+    </div>
+
+    <div style="color: #333; font-size: 0.6rem; margin-bottom: 20px;">
+        © 2026 MONEHUB RECON UNIT. ALL RIGHTS RESERVED.
+    </div>
+
+</body>
+</html>
